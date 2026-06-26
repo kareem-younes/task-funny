@@ -1,0 +1,85 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+*::selection{
+background-color: #0ef;
+color: #fff;
+
+}
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #282e35;
+min-height: 100vh;
+
+}
+
+
+.wrapper{
+position: relative;
+width: 600px;
+height: 400px;
+background-color: #ffffffff;
+border-radius: 20px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+.wrapper img{
+width: 190px;
+height: 150px;
+
+}
+h1{
+font-size: 3em;
+color: #282e35;
+margin: 15 0;
+
+}
+
+.btn-groub{
+height: 40px;
+width: 100px;
+display: flex;
+justify-content: center;
+align-items: center;
+margin-top: 15px;
+
+}
+.btn-groub button{
+position: absolute;
+width: 150px;
+height: inherit;
+font-size: 1.3em;
+color: #606060;
+font-weight: 600;
+cursor: pointer;
+border: #0ef solid 2px;
+border-radius: 30px;
+outline: none;
+box-shadow: 0 2px 4px rgba(0, 0, 0, .5);
+
+}
+.btn-groub button:hover{
+transition-delay: 0s,1s;
+color: #606060;
+box-shadow: 0 0 10px #0ef,0 0 20px #0ef,0 0 40px #0ef,0 0 80px #0ef,0 0 160px #0ef;
+
+
+
+}
+.btn-groub button:nth-child(1){
+margin-left: -200px;
+background-color: #f1f1f1;
+
+}
+.btn-groub button:nth-child(2){
+margin-right: -200px;
+color: #282e35;
+
+}
